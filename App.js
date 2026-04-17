@@ -1,3 +1,4 @@
+import 'react-native-url-polyfill/auto';
 import 'react-native-gesture-handler';
 import React from 'react';
 import { ActivityIndicator, View } from 'react-native';
@@ -11,6 +12,7 @@ import { AuthProvider, useAuth } from './src/AuthContext';
 
 // Screens
 import { LoginScreen, RegisterScreen } from './src/LoginScreen';
+import ForgotPasswordScreen from './src/ForgotPasswordScreen';
 import HomeScreen from './src/HomeScreen';
 import { ProjectsListScreen, AddProjectScreen, ProjectDetailScreen, AddTaskScreen, AddDocumentScreen } from './src/ProjectsScreen';
 import DocumentsScreen from './src/DocumentsScreen';
@@ -92,6 +94,7 @@ function AuthStack() {
     <Stack.Navigator screenOptions={{ headerShown: false }}>
       <Stack.Screen name="Login" component={LoginScreen} />
       <Stack.Screen name="Register" component={RegisterScreen} />
+      <Stack.Screen name="ForgotPassword" component={ForgotPasswordScreen} />
     </Stack.Navigator>
   );
 }
